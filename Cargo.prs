@@ -1,0 +1,14 @@
+
+
+cargo build --bin mcp-server --features="mcp-server"
+/home/sameer/Shared/Sync/Private/Apps/services/mcp/browser-use-rs/target/debug/mcp-server --headed
+
+cargo run --manifest-path '/home/sameer/Shared/Sync/Private/Apps/services/mcp/browser-use-rs/Cargo.toml' --bin mcp-server --features="mcp-server" -- --headed &> '/home/sameer/Shared/Sync/Private/Apps/services/mcp/browser-use-rs/Cargo.log'
+
+cargo run --manifest-path '/home/sameer/Shared/Sync/Private/Apps/services/mcp/browser-use-rs/Cargo.toml' --bin mcp-server --features="mcp-server" &> '/home/sameer/Shared/Sync/Private/Apps/services/mcp/browser-use-rs/Cargo.log'
+
+
+npx @playwright/mcp@latest --port 8931
+npx @playwright/mcp@latest --config '/home/sameer/Shared/Sync/Private/Apps/services/mcp/browser-use-rs/config_playwright.json'
+npx -y @microsoft/playwright-mcp install
+npx -y @microsoft/playwright-mcp --transport sse --port 8931
