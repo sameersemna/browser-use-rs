@@ -1,0 +1,17 @@
+{
+    "yaml.schemas": {
+        "file:///home/sameer/.vscode/extensions/continue.continue-1.2.17-linux-x64/config-yaml-schema.json": [
+            ".continue/**/*.yaml"
+        ],
+        "file:///home/sameer/.vscode/extensions/continue.continue-1.2.19-linux-x64/config-yaml-schema.json": [
+            ".continue/**/*.yaml"
+        ],
+        "file:///home/sameer/.vscode/extensions/continue.continue-1.2.21-linux-x64/config-yaml-schema.json": [
+            ".continue/**/*.yaml"
+        ],
+        "file:///home/sameer/.vscode/extensions/continue.continue-1.2.22-linux-x64/config-yaml-schema.json": [
+            ".continue/**/*.yaml",
+            "file:///home/sameer/.continue/config.yaml"
+        ]
+    }
+}
